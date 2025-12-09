@@ -1,0 +1,12 @@
+-- CreateTable
+CREATE TABLE "public"."Student" (
+    "id" SERIAL NOT NULL,
+    "name" TEXT NOT NULL,
+    "studentNum" INTEGER NOT NULL,
+    "grade" INTEGER NOT NULL,
+
+    CONSTRAINT "Student_pkey" PRIMARY KEY ("id")
+);
+
+-- CreateIndex
+CREATE UNIQUE INDEX "Student_studentNum_key" ON "public"."Student"("studentNum");
